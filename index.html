@@ -1,12 +1,95 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
- <meta charset="UTF-8">
- <title>Moja Wizytówka</title>
- <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wizytówka | Witold Smołucha</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
- <header><h1>Moja Wizytówka - Portfolio</h1></header>
- <main>Moja wizytówka...</main>
+
+    <nav class="navbar">
+        <div class="logo">WS<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">O mnie</a></li>
+            <li><a href="#education">Wykształcenie</a></li>
+            <li><a href="#experience">Doświadczenie</a></li>
+            <li><a href="#contact">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content fade-in">
+            <p class="subtitle">Cześć, nazywam się</p>
+            <h1>Witold<span class="highlight">Smołucha</span></h1>
+            <h2 class="typing-text">I jestem <span id="typed-role"></span></h2>
+            <a href="#contact" class="btn">Skontaktuj się</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section slide-up">
+            <h2 class="section-title">O mnie</h2>
+            <div class="card">
+                <p>Jestem studentem I roku Informatyki na Akademii Tarnowskiej. Od njamłodszych lat interesowałem się szeroko pojętą informatyką.</p>
+            </div>
+        </section>
+
+        <section id="education" class="section slide-up">
+            <h2 class="section-title">Wykształcenie</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>Akademia tarnowska</h3>
+                    <p class="date">2025-</p>
+                    <p>Studia inżynierskie, kierunek: Informatyka</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Zespół Szkół Elektryczno-Mechanicznych w Tarnowie</h3>
+                    <p class="date">2020-2025</p>
+                    <p>Kierunek: Technik Informatyk. Posiadam kwalifikacje zawodowe INF.03 oraz INF.02. Zaliczyłem również kurs CNAP.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section slide-up">
+            <h2 class="section-title">Dośiwadzcenie zawodowe</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3></h3>
+                    <p class="date">Wakacje 2024</p>
+                    <p>Praca za granicą przy zbiorach</p>
+                </div>
+                <div class="timeline-item">
+                    <h3></h3>
+                    <p class="date">Wakacje 2023</p>
+                    <p>Pracownik proukcji w firmie WIMED</p>
+                </div>
+                <div class="timeline-item">
+                    <h3></h3>
+                    <p class="date">2023</p>
+                    <p>Praca fizyczna</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section slide-up">
+            <h2 class="section-title">Kontakt</h2>
+            <div class="card contact-card">
+                <p>Otwarty na nowe wyzwania! Złap mnie tutaj:</p>
+                <ul class="contact-links">
+                    <li>📧 Email: <a href="mailto:smoluchawit@gmail.com">smoluchawit@gmail.com</a></li>
+                    <li>💻 GitHub: <a href="https://github.com/smoluchawit" target="_blank">github.com/smoluchawit</a></li>
+                    <li>💼 LinkedIn: <a href="[TwójLinkDoLinkedIn]" target="_blank">Profil LinkedIn</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Witold Smołucha. Zbudowane z pasją.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
